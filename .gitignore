@@ -1,0 +1,19 @@
+# 抓取产物与本地缓存
+*.csv
+*.jsonl
+xmk_dump/
+.cache/
+cookies.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
